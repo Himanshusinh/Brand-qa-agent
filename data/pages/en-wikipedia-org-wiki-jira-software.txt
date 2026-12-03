@@ -1,0 +1,66 @@
+Jira (software)
+Jira (/ˈdʒiːrə/ JEE-rə,[4] formerly stylized JIRA) is a software product developed by Atlassian that allows bug tracking, issue tracking and agile project management. Jira is used by a large number of clients and users globally for project, time, requirements, task, bug, change, code, test, release, and sprint management.
+Naming
+[edit]
+The product name comes from the last two syllables of Gojira, the Japanese name for Godzilla[5] as well as the name of the 1998 version and suffix. The name originated from a nickname Atlassian developers used to refer to Bugzilla, which was previously used internally for bug-tracking.[5]
+Description
+[edit]
+According to Atlassian, Jira is used for issue tracking and project management.[6] Some of the organizations that have used Jira at some point in time for bug-tracking and project management include Fedora Commons,[7] Hibernate,[8] and the Apache Software Foundation, which uses both Jira and Bugzilla.[9] Jira includes tools allowing migration from competitor Bugzilla.[10]
+Jira Cloud also supports data transfers with Asana,[11] Easy8[12] and Trello,[13] as well as data export in CSV format.[14]
+Jira is offered in three packages:[15]
+- Jira Software includes the base software, including agile project management features (previously a separate product: Jira Agile).
+- Jira Service Management is intended for use by IT operations or business service desks.
+- Jira Align is intended for strategic product and portfolio management.
+Jira is written in Java and uses the Pico inversion of control container, Apache OFBiz entity engine, and WebWork 1 technology stack. For remote procedure calls (RPCs), Jira has REST, SOAP, and XML-RPC interfaces.[16] Jira integrates with source control programs such as Clearcase, Concurrent Versions System (CVS), Git, Mercurial, Perforce,[17] Subversion,[18] and Team Foundation Server. It ships with various translations including English, French, German, Japanese, and Spanish.[19]
+Jira implements the Networked Help Desk API for sharing customer support tickets with other issue tracking systems.[20]
+License
+[edit]
+Jira is a commercial software product that can be licensed for running on-premises or available as a hosted application.[21]
+Atlassian provides Jira for free to open source projects meeting certain criteria, and to organizations that are non-academic, non-commercial, non-governmental, non-political, non-profit, and secular. The full source code is available for its users to modify under a developer source license.[21]
+Security
+[edit]
+In April 2010, a cross-site scripting vulnerability in Jira led to the compromise of two Apache Software Foundation servers. The Jira password database was also compromised. The database contained unsalted password hashes, which are vulnerable to rainbow attacks, dictionary lookups and cracking tools. Apache advised users to change their passwords.[22] Atlassian themselves were also targeted as part of the same attack and admitted that a legacy database with passwords stored in plain text had been compromised.[23]
+Evolution
+[edit]
+When launched in 2002, Jira was purely issue tracking software, targeted at software developers. The app was later adopted by non-IT organizations as a project management tool. The process accelerated after the launch of Atlassian Marketplace in 2012, which allowed third-party developers to offer project management plugins for Jira.[24] BigPicture, Scriptrunner, Advanced Roadmaps (formerly Portfolio), Structure, Tempo Planner, and ActivityTimeline[25][26] are major project management plugins for Jira.[27]
+Jira Service Management
+[edit]
+Jira Service Management (JSM) was originally launched in 2013 as Jira Service Desk, targeting IT operations and business service desk use cases. In 2020, Atlassian rebranded and expanded the product as Jira Service Management, integrating incident management and on-call alerting functionality from Opsgenie, a company Atlassian had acquired in 2018.[28] The rebrand also introduced capabilities aligned with the ITIL framework, including change management, problem management, and a configuration management database (CMDB).[29]
+Jira Service Management received PinkVERIFY ITIL 4 certification from Pink Elephant in 2023.[30] This certification lapsed in 2024 after ITIL 4 tool certification processes transitioned from Pink Elephant to PeopleCert; as a result, the product no longer appears on Pink Elephant's certified-tool listings.[30] Atlassian has stated it holds current ITIL 4 certification through PeopleCert's Accredited Tool Vendors program.
+Jira Service Management integrates with other Atlassian products, including Jira Software, Confluence, and Statuspage.[31] Beyond IT service management, it supports broader enterprise service management (ESM) applications, such as human resources and legal request handling.[32]
+See also
+[edit]
+References
+[edit]
+- ↑ "Jira". Atlassian.com. Archived from the original on 9 September 2020. Retrieved 8 September 2020.
+- ↑ "About us". Atlassian.com official website. Archived from the original on 30 September 2023. Retrieved 27 February 2012.
+- ↑ "Jira Software 10.1.x release notes".
+- ↑ "How is JIRA pronounced?". Atlassian.com official website. Archived from the original on 3 November 2022. Retrieved 8 April 2019.
+- 1 2 "What does JIRA mean?". Atlassian.com official website. Archived from the original on 12 June 2018. Retrieved 5 November 2019.
+- ↑ "Customers". Atlassian.com official website. Archived from the original on 7 September 2015. Retrieved 2 December 2020.
+- ↑ "Fedora Repository Project". DuraSpace. Archived from the original on 22 August 2018. Retrieved 28 January 2014.
+- ↑ "Hibernate Home page". Archived from the original on 23 February 2011. Retrieved 10 May 2018.
+- ↑ "Issues.Apache.org". The Apache Software Foundation. Archived from the original on 30 September 2023. Retrieved 15 September 2011.
+- ↑ "ApacheJira". Apache.org. Archived from the original on 6 July 2019. Retrieved 25 September 2008.
+- ↑ "Asana for Jira Cloud: two-way task & field sync". Asana Help Center. Retrieved 1 December 2026.
+- ↑ "Data import from Jira". Easy8. Retrieved 1 December 2026.
+- ↑ Shah, Agam (25 February 2025). "Atlassian refocuses Trello on individual task management". Computerworld. Retrieved 1 December 2026.
+- ↑ "Export issues from Jira cloud in CSV format". Atlassian Support. Retrieved 1 December 2026.
+- ↑ "Jira Overview". Atlassian.com official website. Archived from the original on 4 February 2023. Retrieved 20 April 2020.
+- ↑ "JIRA RPC Services". Atlassian.com official website. 21 October 2011. Archived from the original on 2 February 2013. Retrieved 3 January 2012.
+- ↑ "Integrating with Development Tools". Atlassian.com official website. Archived from the original on 31 May 2015. Retrieved 12 October 2012.
+- ↑ "Subversion JIRA plugin". Atlassian.com official website. 18 July 2012. Archived from the original on 27 January 2013. Retrieved 23 July 2012.
+- ↑ "Choosing a Default Language". Atlassian.com official website. Archived from the original on 26 June 2015. Retrieved 13 October 2011.
+- ↑ Latkiewicz, Matthew (7 June 2011). "Zendesk's JIRA Integration Rocks!". Archived from the original on 20 October 2019. Retrieved 6 May 2016.
+- 1 2 "Licensing and Pricing". Atlassian.com official website. Archived from the original on 14 July 2011. Retrieved 10 July 2011.
+- ↑ Golucci, Philip (13 April 2010). "apache.org incident report for 04/09/2010". Apache Software Foundation. Archived from the original on 5 November 2022. Retrieved 29 May 2013.
+- ↑ Cannon-Brookes, Mike (13 April 2010). "Oh man, what a day! An update on our security breach". Atlassian Blogs – Atlassian.com official website. Atlassian. Archived from the original on 13 September 2016. Retrieved 29 May 2013.
+- ↑ "Atlassian Launches A Marketplace For Project Management Add-Ons – TechCrunch". techcrunch.com. 30 May 2012. Archived from the original on 12 August 2016. Retrieved 2 July 2018.
+- ↑ "Resource Planning in Jira: Top 7 apps on the Marketplace". Reliex. 12 February 2020. Archived from the original on 28 October 2021. Retrieved 28 October 2021.
+- ↑ "Resource Planning & Timesheets for Jira | ActivityTimeline". activitytimeline.com. Retrieved 16 August 2022.
+- ↑ "Jira Project Management Tool. Compare "big 4" | SoftwarePlant". SoftwarePlant.com. 24 March 2018. Archived from the original on 30 November 2020. Retrieved 2 July 2018.
+- ↑ "Why Jira Service Desk changed". Atlassian Community. Retrieved 6 August 2026.
+- ↑ "Jira Service Desk is now Jira Service Management". Oxalis. Retrieved 6 August 2026.
+- 1 2 "Let's Celebrate! Jira Service Management receives PinkVerify ITIL 4 Certification". Atlassian Community. Retrieved 6 August 2026.
+- ↑ "Jira Service Management features: Service desk". Atlassian. Retrieved 6 August 2026.
+- ↑ "Jira Service Management". Softabase. Retrieved 6 August 2026.
